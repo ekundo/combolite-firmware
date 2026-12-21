@@ -1,0 +1,7 @@
+combolite-manifest-v1
+version=fab-Y8-439-gfb0f0f7
+app=200c3519bd166662e28ccd9e32a92b9eccd58543870443c48194f8cc3f2a07aa 1686192 https://github.com/ekundo/combolite-firmware/releases/download/v1.0-rev5/combolite.bin
+www=c7cbf49823523683016ece29e823443a55f68a2a16720ab9e86c8368c868a55d 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.0-rev5/www.bin
+fpga=ed869feea6ea9b788fe3e07a2b973be43c5fbb2f4c4260711dd469c2cb4e286b 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.0-rev5/rev5-he.cjed
+fpga-hc=8707085ae5b2db0228d8622ba4ca00f7d2551acd1424698bca36fbe8b645fc69 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.0-rev5/rev5-hc.cjed
+sig=3046022100e370fb96194765a58c6ebc84743ac07930c05d6338b88c0f5c749ebbde523a00022100f3c33d3d795114c2dcc565bc88a4d1211f810af8f5d3f04fd42b2a739a2793b9
