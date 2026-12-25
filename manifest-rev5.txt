@@ -1,8 +1,8 @@
 combolite-manifest-v1
-version=fab-Y8-558-gc82faa9
-app=b132d1d06f365a0a4eef45041392db362be1e0a82aa1b7295c16f57efb8c4a78 1710752 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/combolite.bin
-www=a2fa131d66ac95d19ce25011f8f7363e65b51a31b181b80c550f43c80656b07c 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/www.bin
-fpga=31dec858d5d8d935b0305382284739d7d8989233d8e47bdfcb121573a79ef28c 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/rev5-he.cjed
-fpga-hc=a36dcf07ca1ca920f3384d7babec8802999a8a1bc5fa139e67bdf9e8879f7064 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/rev5-hc.cjed
-notes=0dd58580cb98f35f468aa71b13053c0116f8a8575414d47333b122ed3fd7248c 1160 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/notes-rev5.txt
-sig=3045022100d3224ae69871510eb5e0dc9163ff6fddc3f12f9ffcf1b9e35da22c2cc41600eb02203c0c3b2f3d35be371e5c3929c8b5b034b18b7255711c0c5ef83889fd7ea73c56
+version=fab-Y8-561-gce45f51
+app=dc4521c815752ec56512bacbb153c365fdb05528ec6e71fbd3be3b0c27a74d2b 1712992 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.3-rev5/combolite.bin
+www=b2e409ab926ceaf22100f72d6ac88efccc5df7983d957437cce88f3d7e742428 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.3-rev5/www.bin
+fpga=31dec858d5d8d935b0305382284739d7d8989233d8e47bdfcb121573a79ef28c 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.3-rev5/rev5-he.cjed
+fpga-hc=a36dcf07ca1ca920f3384d7babec8802999a8a1bc5fa139e67bdf9e8879f7064 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.3-rev5/rev5-hc.cjed
+notes=aba27b41cc4da1245324ae9a8a1e0ef63c46b3632095d17f0e4099f574171028 1468 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.3-rev5/notes-rev5.txt
+sig=304602210090865ca7f6fc439ed9d0afd849314ee2e0dd319940b35968bda7c35b9074265b022100af09b0467dd22d17fb60a7fb95efa6f7872e201d54dd90aaa156b867d72ca1c6
