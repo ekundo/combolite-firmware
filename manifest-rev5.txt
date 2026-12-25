@@ -1,8 +1,8 @@
 combolite-manifest-v1
-version=fab-Y8-557-g076c8da
-app=18bf8302b160dd06faecc7e77c9a52c9d45bb22a2b9bfebeb691944ad284f7e6 1710592 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.1-rev5/combolite.bin
-www=a2fa131d66ac95d19ce25011f8f7363e65b51a31b181b80c550f43c80656b07c 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.1-rev5/www.bin
-fpga=7f992bc2c17dc7038bc5088b48e3ffe515ea72955be5c0755bdfefe2cbc7f4d6 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.1-rev5/rev5-he.cjed
-fpga-hc=6f36da14bbc015faf16c7cc800d77670bff7e0da0e3fef16cd57470b4a2cef05 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.1-rev5/rev5-hc.cjed
-notes=69925476b55d1dcdc3d035ea62e21680c8caeaad29adde3462f716e909622303 785 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.1-rev5/notes-rev5.txt
-sig=3045022100b5f941945415e3b4f457a69e62786267a536f733fb84ede29a72a9029f2898cb0220577ae3a78b51cd0208e6c1e36b0bc3e5dce988b78122c0496957fc8cb62d0d03
+version=fab-Y8-558-gc82faa9
+app=b132d1d06f365a0a4eef45041392db362be1e0a82aa1b7295c16f57efb8c4a78 1710752 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/combolite.bin
+www=a2fa131d66ac95d19ce25011f8f7363e65b51a31b181b80c550f43c80656b07c 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/www.bin
+fpga=31dec858d5d8d935b0305382284739d7d8989233d8e47bdfcb121573a79ef28c 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/rev5-he.cjed
+fpga-hc=a36dcf07ca1ca920f3384d7babec8802999a8a1bc5fa139e67bdf9e8879f7064 116008 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/rev5-hc.cjed
+notes=0dd58580cb98f35f468aa71b13053c0116f8a8575414d47333b122ed3fd7248c 1160 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.2-rev5/notes-rev5.txt
+sig=3045022100d3224ae69871510eb5e0dc9163ff6fddc3f12f9ffcf1b9e35da22c2cc41600eb02203c0c3b2f3d35be371e5c3929c8b5b034b18b7255711c0c5ef83889fd7ea73c56
