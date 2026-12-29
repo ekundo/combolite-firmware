@@ -1,8 +1,8 @@
 combolite-manifest-v1
-version=fab-Y8-562-g9dcd59e
-app=5718e69cad64d2b44401f18f46af557818fc622c552b078a3658f1172779d1b5 1713280 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.4-rev5/combolite.bin
-www=bdc410db0453e1c64eb580ffa0ca4c061b096e52a091fac3baad5587831586e0 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.4-rev5/www.bin
-fpga=1c100b8db78e650be6a4e2122cd8f37c0379ec06d08a074a99686ee1089c28ee 115896 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.4-rev5/rev5-he.cjed
-fpga-hc=53f04145ae721e8ab616838ed545305b258204f4e1c01dc3745cde824835452c 115896 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.4-rev5/rev5-hc.cjed
-notes=19a7afaf40d5776b6ed48b388ad6f68918ce8d066aad959fce603d7f737177e1 1674 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.4-rev5/notes-rev5.txt
-sig=3045022015d982747cfca4f8af193cfe7c69b080e5aada295cda83e1b86d6d12634b7893022100d86b63b3f9b02750811bf19a1ec7116111a8479ac71dc0c52737f2c192778ed6
+version=fab-Y8-569-g207e21b
+app=6d2740c7b4053979d9481b2d658dc729fc73278d372a53bed47feac49021822f 1740864 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.5-rev5/combolite.bin
+www=bb9a4022b9775b04d60c12ebfd4a45a36dbc10fd2ff1170e2d499484007ec02b 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.5-rev5/www.bin
+fpga=ce050a2d3e348c7348147ffd95d88e9abb32dd65b6252921e673dbde893b1a23 115800 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.5-rev5/rev5-he.cjed
+fpga-hc=9d4420d5cf510bb3e8e59ef36cd63dce44201cad2e7256d063da873448239f79 115800 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.5-rev5/rev5-hc.cjed
+notes=404764745adfff4fa3f28741a4bb392cae94d0577c294ddc9e81eed1cfc39f34 1564 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.5-rev5/notes-rev5.txt
+sig=3044022028ec0f8824b336aed9e819729150f216c423e8caa372ccea3f7fb9cdc38f012e02203b72518d1811def5980fc37eff35d75a65643ec515254e99651dc4996647dda7
