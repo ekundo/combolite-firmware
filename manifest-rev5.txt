@@ -1,8 +1,8 @@
 combolite-manifest-v1
-version=fab-Y8-571-g176a99d
-app=386d932d7ad306bd6f0979bc4e94a07b2130b5e4df2f443a09656fc032e91c72 1741152 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.6-rev5/combolite.bin
-www=bb9a4022b9775b04d60c12ebfd4a45a36dbc10fd2ff1170e2d499484007ec02b 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.6-rev5/www.bin
-fpga=ce050a2d3e348c7348147ffd95d88e9abb32dd65b6252921e673dbde893b1a23 115800 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.6-rev5/rev5-he.cjed
-fpga-hc=9d4420d5cf510bb3e8e59ef36cd63dce44201cad2e7256d063da873448239f79 115800 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.6-rev5/rev5-hc.cjed
-notes=6c298c3900da05d62f05810bf04cf8ada09e1d4ef3eabcb964353c0bce436937 689 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.6-rev5/notes-rev5.txt
-sig=30450221009997dec4a6c6193b69eaaf292a5c7da98ebdfa7fe21d0654e5330bdd4560fb96022075ae99e0aa30287261c43a497042021dad7d42239fd4a052fdbff6fe671a1984
+version=fab-Y8-585-gd761ddb
+app=398bd9a9ffee3523251ab3e089d0726da23a9b52c2099c98a34be087a1a44aab 1764768 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/combolite.bin
+www=e3d3809d81c4df7d76f0e8cdfb57181c87874897c6334f7a5b73b06f57ea61d5 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/www.bin
+fpga=33d6e04b877c065e36640f2dcfc3e3ea7c50284a12a7ac277cca5868bddde9d8 116584 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/rev5-he.cjed
+fpga-hc=347ac3a450b27d53e25daf92a51cf63377c0a05a15317474971980d2b398bac5 116584 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/rev5-hc.cjed
+notes=370e52bc425992983dd64895497224e535add24bb3582a8471857edab9d63b2f 1946 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/notes-rev5.txt
+sig=3046022100b1053dc90aba33f0946df5357d129646e7f72a60d773412c154be9a9630ab61f0221008ea223747995e7e14c13ff9f2354306e290f3a08999e594d774c6b9467f67c75
