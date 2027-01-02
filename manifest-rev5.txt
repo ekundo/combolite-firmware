@@ -1,8 +1,8 @@
 combolite-manifest-v1
-version=fab-Y8-585-gd761ddb
-app=398bd9a9ffee3523251ab3e089d0726da23a9b52c2099c98a34be087a1a44aab 1764768 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/combolite.bin
-www=e3d3809d81c4df7d76f0e8cdfb57181c87874897c6334f7a5b73b06f57ea61d5 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/www.bin
-fpga=33d6e04b877c065e36640f2dcfc3e3ea7c50284a12a7ac277cca5868bddde9d8 116584 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/rev5-he.cjed
-fpga-hc=347ac3a450b27d53e25daf92a51cf63377c0a05a15317474971980d2b398bac5 116584 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/rev5-hc.cjed
-notes=370e52bc425992983dd64895497224e535add24bb3582a8471857edab9d63b2f 1946 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.7-rev5/notes-rev5.txt
-sig=3046022100b1053dc90aba33f0946df5357d129646e7f72a60d773412c154be9a9630ab61f0221008ea223747995e7e14c13ff9f2354306e290f3a08999e594d774c6b9467f67c75
+version=fab-Y8-586-g189d92b
+app=cd93ff0bdfaecf089edf5f6fb882bd889c1e426eb40bf0633523d90da0103600 1764768 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.8-rev5/combolite.bin
+www=e3d3809d81c4df7d76f0e8cdfb57181c87874897c6334f7a5b73b06f57ea61d5 2031616 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.8-rev5/www.bin
+fpga=33d6e04b877c065e36640f2dcfc3e3ea7c50284a12a7ac277cca5868bddde9d8 116584 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.8-rev5/rev5-he.cjed
+fpga-hc=347ac3a450b27d53e25daf92a51cf63377c0a05a15317474971980d2b398bac5 116584 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.8-rev5/rev5-hc.cjed
+notes=795318cc0357dac9c3592c6cdb889f84fe42e4cd58e1980a04c7861721b9186b 1970 https://github.com/ekundo/combolite-firmware/releases/download/v1.2.8-rev5/notes-rev5.txt
+sig=304502205922c2d7d6de9713ef6ff703d2b75a676d74dfcc9a1bb881df893c1b3e8b8292022100afd56d9cfb869401c7df92d6e6a2bd9fea1ed94640d06baccd78b5e10a5c0d28
